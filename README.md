@@ -32,3 +32,9 @@ npm run build
 ```
 
 The map uses OpenStreetMap tiles and needs an internet connection.
+
+## Progressive Web App
+
+The production build includes a web app manifest, GoDropa install icons, and a service worker that caches the app shell and static assets. The service worker is registered in production only. When offline, the cached app shell is available where its resources have been cached; external OpenStreetMap tiles still require an internet connection.
+
+Install prompts require HTTPS in production; `localhost` is treated as a secure origin for local testing. To test the service worker locally, run `npm run build` followed by `npm start`.

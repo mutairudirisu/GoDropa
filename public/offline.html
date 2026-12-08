@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#FF5A00">
+    <title>GoDropa — Offline</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        align-items: center;
+        background: #fffaf7;
+        color: #302820;
+        display: flex;
+        font-family: Arial, sans-serif;
+        justify-content: center;
+        margin: 0;
+        min-height: 100vh;
+        padding: 24px;
+        text-align: center;
+      }
+      main { max-width: 360px; }
+      img { height: 72px; width: 72px; }
+      h1 { font-size: 24px; margin: 20px 0 8px; }
+      p { color: #716b65; line-height: 1.5; margin: 0; }
+      button {
+        background: #ff5a00;
+        border: 0;
+        border-radius: 14px;
+        color: white;
+        cursor: pointer;
+        font: inherit;
+        font-weight: 700;
+        margin-top: 24px;
+        padding: 14px 22px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/godropa-icon.svg" alt="">
+      <h1>You’re offline</h1>
+      <p>Reconnect to the internet to continue using GoDropa. Your saved app shell will be available once it has loaded online.</p>
+      <button type="button" onclick="location.reload()">Try again</button>
+    </main>
+  </body>
+</html>
